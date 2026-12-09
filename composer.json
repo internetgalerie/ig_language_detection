@@ -1,7 +1,7 @@
 {
     "name": "internetgalerie/ig-language-detection",
     "type": "typo3-cms-extension",
-    "description": "Language detection in PSR-15 middleware",
+    "description": "Language detection in PSR-15 middleware - Language detection in PSR-15 middleware. Based on the Accept-Language Header the corresponding site config is choosen. Additional configuration in YAML site configuration is available like aliases and more",
     "keywords": [
         "TYPO3",
         "extension",
